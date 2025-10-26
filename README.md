@@ -1,4 +1,4 @@
-# 📘 FastAPI JWT CRUD Example
+# 📘 BookShelf FastAPI Project
 
 ## 🚀 Overview
 This project is a **fully asynchronous RESTful API** built using **FastAPI**, featuring:
