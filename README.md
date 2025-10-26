@@ -13,20 +13,6 @@ This API can serve as a **learning project** or a **production-ready template** 
 
 ---
 
-## 🏗️ Project Structure
-
-📂 Project/
-│
-├── auth.py # JWT authentication utilities (create & verify tokens)
-├── database.py # Async SQLAlchemy engine, session, and base model
-├── main.py # Main FastAPI app with routes, rate limiting, CRUD
-├── models.py # SQLAlchemy model (Book)
-├── schemas.py # Pydantic schemas for validation
-└── books.db # SQLite database (auto-created)
-
-
----
-
 ## ⚙️ Tech Stack
 
 | Component | Technology Used |
